@@ -15,7 +15,7 @@ description: "Books on public policy, technology geopolitics, and public finance
       "url": "https://pranaykotas.com",
       "sameAs": [
         "https://www.wikidata.org/wiki/Q139565581",
-        "https://takshashila.org.in/people/pranay-kotasthane",
+        "https://takshashila.org.in/content/team/pranay-kotasthane.html",
         "https://www.linkedin.com/in/pranaykotas/",
         "https://www.amazon.in/stores/author/B0BSVH1PMC",
         "https://www.goodreads.com/author/show/15179068.Pranay_Kotasthane",
