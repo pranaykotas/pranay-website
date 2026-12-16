@@ -80,6 +80,7 @@ website:
 
 format:
   html:
+    canonical-url: true   # <link rel="canonical"> on every page, from site-url
     theme:
       light: [cosmo, styles.scss]
     toc: true
