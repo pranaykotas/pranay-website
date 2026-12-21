@@ -1,10 +1,6 @@
 [
   {
-    "listing": "/op-eds/index.html",
-    "items": []
-  },
-  {
-    "listing": "/index.html",
+    "listing": "/publications/index.html",
     "items": []
   },
   {
@@ -12,7 +8,11 @@
     "items": []
   },
   {
-    "listing": "/publications/index.html",
+    "listing": "/index.html",
+    "items": []
+  },
+  {
+    "listing": "/op-eds/index.html",
     "items": []
   }
 ]
