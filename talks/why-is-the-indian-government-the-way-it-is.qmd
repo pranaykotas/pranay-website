@@ -1,0 +1,26 @@
+---
+title: "Why is the Indian Government the Way It Is?"
+description: "A Pint of View lecture on why India's governments behave the way they do, from state capacity and decentralisation to growth and corruption."
+date: 2026-12-20
+image: ../images/why-indian-government-way-it-is.jpg
+image-alt: "Title slide for Why is the Indian Government the Way It Is?"
+open-graph:
+  title: "Why is the Indian Government the Way It Is? | Pranay Kotasthane"
+  description: "A Pint of View lecture on India's state capacity, decentralisation, growth, and corruption."
+  image: ../images/why-indian-government-way-it-is.jpg
+twitter-card:
+  title: "Why is the Indian Government the Way It Is? | Pranay Kotasthane"
+  description: "A Pint of View lecture on India's state capacity, decentralisation, growth, and corruption."
+  image: ../images/why-indian-government-way-it-is.jpg
+toc: false
+---
+
+**Pint of View · December 20, 2026**
+
+Why do India's governments behave the way they do? This talk challenges common assumptions about state capacity, decentralisation, economic growth, and corruption.
+
+![Title slide for Why is the Indian Government the Way It Is?](../images/why-indian-government-way-it-is.jpg)
+
+[Download the slides (PDF)](../assets/slides/why-indian-government-way-it-is.pdf){.btn .btn-primary target="_blank"}
+
+[More talks](../talks.qmd)
