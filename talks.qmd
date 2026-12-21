@@ -130,6 +130,16 @@ Transfers are not linked to health indicators. Instead, such transfers by and la
 ## Public Policy
 
 ::: {.talk-card}
+### Why is the Indian Government the Way It Is?
+**Event:** Pint of View
+**Date:** December 20, 2026
+
+Why does the Indian government behave the way it does? This talk challenges common assumptions about India's state capacity, decentralisation, economic growth, and corruption.
+
+[Download slides](assets/slides/why-indian-government-way-it-is.pdf){.btn .btn-primary target="_blank"}
+:::
+
+::: {.talk-card}
 ### Indian Society as a Change Maker
 **Event:** Manthan, Hyderabad
 **Date:** September 2020
