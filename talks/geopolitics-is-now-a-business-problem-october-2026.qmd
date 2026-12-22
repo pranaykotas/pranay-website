@@ -1,0 +1,26 @@
+---
+title: "Geopolitics Is Now a Business Problem"
+description: "Supply chains, choke points, China's economic coercion, and what CEOs should track."
+date: 2026-10-14
+image: ../images/IMA-CEO-HTG-v2.jpg
+image-alt: "Title slide for Geopolitics Is Now a Business Problem"
+open-graph:
+  title: "Geopolitics Is Now a Business Problem | Pranay Kotasthane"
+  description: "Supply chains, choke points, China's economic coercion, and what CEOs should track."
+  image: ../images/IMA-CEO-HTG-v2.jpg
+twitter-card:
+  title: "Geopolitics Is Now a Business Problem | Pranay Kotasthane"
+  description: "Supply chains, choke points, China's economic coercion, and what CEOs should track."
+  image: ../images/IMA-CEO-HTG-v2.jpg
+toc: false
+---
+
+**IMA India CEO Forum · October 14, 2026**
+
+This updated lecture examines geopolitical risks in supply chains, China's economic coercion, and how CEOs can identify vulnerabilities and opportunities.
+
+![Title slide for Geopolitics Is Now a Business Problem](../images/IMA-CEO-HTG-v2.jpg)
+
+[Download the slides (PDF)](../assets/slides/IMA-CEO-HTG-v2.pdf){.btn .btn-primary target="_blank"}
+
+[More talks](../talks.qmd)

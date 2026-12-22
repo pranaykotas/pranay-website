@@ -1,0 +1,25 @@
+---
+title: "How to Think About Samaaj, Sarkaar, and Bazaar"
+description: "Three lenses for understanding how society, government, and markets interact in public policy."
+image: ../images/samaaj-sarkaar-bazaar.jpg
+image-alt: "Title slide for How to Think About Samaaj, Sarkaar, and Bazaar"
+open-graph:
+  title: "How to Think About Samaaj, Sarkaar, and Bazaar | Pranay Kotasthane"
+  description: "Three lenses for understanding how society, government, and markets interact in public policy."
+  image: ../images/samaaj-sarkaar-bazaar.jpg
+twitter-card:
+  title: "How to Think About Samaaj, Sarkaar, and Bazaar | Pranay Kotasthane"
+  description: "Three lenses for understanding how society, government, and markets interact in public policy."
+  image: ../images/samaaj-sarkaar-bazaar.jpg
+toc: false
+---
+
+**Life Lessons · October 2026**
+
+Markets, governments, and societies each have strengths and failure modes. This lecture looks at how they interact and why public policies often have effects their designers did not expect.
+
+![Title slide for How to Think About Samaaj, Sarkaar, and Bazaar](../images/samaaj-sarkaar-bazaar.jpg)
+
+[Download the slides (PDF)](../assets/slides/samaaj-sarkaar-bazaar.pdf){.btn .btn-primary target="_blank"}
+
+[More talks](../talks.qmd)

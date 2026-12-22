@@ -8,6 +8,18 @@ I try to open access to my slides from talks I have delivered on semiconductor g
 ## Semiconductor Geopolitics
 
 ::: {.talk-card}
+### [Game On: The State of India's Semiconductor Ecosystem](talks/game-on-indias-semiconductor-ecosystem.qmd)
+**Event:** Lossfunk, Bengaluru
+**Date:** November 2026
+
+A stocktake of India's chip manufacturing and design efforts, the ambitions of Semicon 2.0, and the execution and state capacity challenges ahead.
+
+[View and share this talk](talks/game-on-indias-semiconductor-ecosystem.qmd){.btn .btn-outline-primary}
+
+[Download slides](assets/slides/ISM2-Lossfunk.pdf){.btn .btn-primary target="_blank"}
+:::
+
+::: {.talk-card}
 ### India's Semiconductor Strategy: A Policy Overview
 
 **Event:** CHIDIPLO Paris Policy Dialogue on *Semiconductor Industrial and Innovation Policy:What Works and What Does Not*
@@ -36,6 +48,18 @@ I have given several versions of this talk, most recently being for the 66th coh
 ---
 
 ## Technology Geopolitics
+
+::: {.talk-card}
+### [Geopolitics Is Now a Business Problem: Supply Chains and Choke Points](talks/geopolitics-is-now-a-business-problem-october-2026.qmd)
+**Event:** IMA India CEO Forum
+**Date:** October 14, 2026
+
+An updated talk on geopolitical risk in supply chains, China's economic coercion, and what CEOs should track.
+
+[View and share this talk](talks/geopolitics-is-now-a-business-problem-october-2026.qmd){.btn .btn-outline-primary}
+
+[Download slides](assets/slides/IMA-CEO-HTG-v2.pdf){.btn .btn-primary target="_blank"}
+:::
 
 ::: {.talk-card}
 ### Geopolitics is Now a Business Problem
@@ -70,6 +94,18 @@ The means, goals, and fallouts of technology contestation.
 ---
 
 ## AI Geopolitics
+
+::: {.talk-card}
+### [Tech, AI, and Comprehensive National Power](talks/tech-ai-and-comprehensive-national-power.qmd)
+**Event:** National Defence College, New Delhi
+**Date:** November 2026
+
+How AI changes national power, and why countries must convert technology into economic and military capability rather than merely possess it.
+
+[View and share this talk](talks/tech-ai-and-comprehensive-national-power.qmd){.btn .btn-outline-primary}
+
+[Download slides](assets/slides/NDC-AI-CNP-2026.pdf){.btn .btn-primary target="_blank"}
+:::
 
 ::: {.talk-card}
 ### The Geopolitics of AI: Perspectives and Implications
@@ -117,6 +153,16 @@ This talk analyses the domains, instruments, and narratives of AI geopolitics.
 ## Public Finance & Fiscal Federalism
 
 ::: {.talk-card}
+### [Fiscal Fables: Stories We Tell About Public Money](talks/fiscal-fables.qmd)
+
+Common misconceptions about how governments tax, borrow, spend, and divide fiscal responsibilities.
+
+[View and share this talk](talks/fiscal-fables.qmd){.btn .btn-outline-primary}
+
+[Download slides](assets/slides/fiscal-fables-talk.pdf){.btn .btn-primary target="_blank"}
+:::
+
+::: {.talk-card}
 ### The regressive nature of central transfers on health
 **Event:** CEPPF, Patna
 **Date:** December 7, 2018
@@ -128,6 +174,18 @@ Transfers are not linked to health indicators. Instead, such transfers by and la
 ---
 
 ## Public Policy
+
+::: {.talk-card}
+### [How to Think About Samaaj, Sarkaar, and Bazaar](talks/how-to-think-about-samaaj-sarkaar-and-bazaar.qmd)
+**Event:** Life Lessons
+**Date:** October 2026
+
+Three lenses for understanding the interactions among society, government, and markets, and why well-intended policies can have unexpected effects.
+
+[View and share this talk](talks/how-to-think-about-samaaj-sarkaar-and-bazaar.qmd){.btn .btn-outline-primary}
+
+[Download slides](assets/slides/samaaj-sarkaar-bazaar.pdf){.btn .btn-primary target="_blank"}
+:::
 
 ::: {.talk-card}
 ### [Why is the Indian Government the Way It Is?](talks/why-is-the-indian-government-the-way-it-is.qmd)

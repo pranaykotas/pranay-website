@@ -1,0 +1,25 @@
+---
+title: "Game On: The State of India's Semiconductor Ecosystem"
+description: "A review of India's semiconductor manufacturing and design progress, the ambitions of Semicon 2.0, and the execution challenges ahead."
+image: ../images/ISM2-Lossfunk.jpg
+image-alt: "Title slide for Game On: The State of India's Semiconductor Ecosystem"
+open-graph:
+  title: "Game On: The State of India's Semiconductor Ecosystem | Pranay Kotasthane"
+  description: "India's semiconductor manufacturing, design, Semicon 2.0, and the execution challenges ahead."
+  image: ../images/ISM2-Lossfunk.jpg
+twitter-card:
+  title: "Game On: The State of India's Semiconductor Ecosystem | Pranay Kotasthane"
+  description: "India's semiconductor manufacturing, design, Semicon 2.0, and the execution challenges ahead."
+  image: ../images/ISM2-Lossfunk.jpg
+toc: false
+---
+
+**Lossfunk, Bengaluru · November 2026**
+
+India has made progress in chip assembly and packaging, while its first commercial fab remains the harder test. This talk examines manufacturing, chip design, Semicon 2.0, and the state capacity needed to deliver on the strategy.
+
+![Title slide for Game On: The State of India's Semiconductor Ecosystem](../images/ISM2-Lossfunk.jpg)
+
+[Download the slides (PDF)](../assets/slides/ISM2-Lossfunk.pdf){.btn .btn-primary target="_blank"}
+
+[More talks](../talks.qmd)

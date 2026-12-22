@@ -1,0 +1,25 @@
+---
+title: "Tech, AI, and Comprehensive National Power"
+description: "Why converting technology into economic and military capability matters more than possessing it."
+image: ../images/NDC-AI-CNP-2026.jpg
+image-alt: "Title slide for Tech, AI, and Comprehensive National Power"
+open-graph:
+  title: "Tech, AI, and Comprehensive National Power | Pranay Kotasthane"
+  description: "Why converting technology into economic and military capability matters more than possessing it."
+  image: ../images/NDC-AI-CNP-2026.jpg
+twitter-card:
+  title: "Tech, AI, and Comprehensive National Power | Pranay Kotasthane"
+  description: "Why converting technology into economic and military capability matters more than possessing it."
+  image: ../images/NDC-AI-CNP-2026.jpg
+toc: false
+---
+
+**National Defence College, New Delhi · November 2026**
+
+This talk asks how AI changes national power. It focuses on the institutions that turn technology into growth and military capability, and the choices facing India and its armed forces.
+
+![Title slide for Tech, AI, and Comprehensive National Power](../images/NDC-AI-CNP-2026.jpg)
+
+[Download the slides (PDF)](../assets/slides/NDC-AI-CNP-2026.pdf){.btn .btn-primary target="_blank"}
+
+[More talks](../talks.qmd)

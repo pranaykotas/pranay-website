@@ -1,0 +1,23 @@
+---
+title: "Fiscal Fables: Stories We Tell About Public Money"
+description: "A talk on common misconceptions about how governments tax, borrow, spend, and divide fiscal responsibilities."
+image: ../images/fiscal-fables-talk.jpg
+image-alt: "Title slide for Fiscal Fables"
+open-graph:
+  title: "Fiscal Fables: Stories We Tell About Public Money | Pranay Kotasthane"
+  description: "Common misconceptions about how governments tax, borrow, spend, and divide fiscal responsibilities."
+  image: ../images/fiscal-fables-talk.jpg
+twitter-card:
+  title: "Fiscal Fables: Stories We Tell About Public Money | Pranay Kotasthane"
+  description: "Common misconceptions about how governments tax, borrow, spend, and divide fiscal responsibilities."
+  image: ../images/fiscal-fables-talk.jpg
+toc: false
+---
+
+This talk uses stories to test familiar claims about public money, from taxation and borrowing to spending and who governs.
+
+![Title slide for Fiscal Fables](../images/fiscal-fables-talk.jpg)
+
+[Download the slides (PDF)](../assets/slides/fiscal-fables-talk.pdf){.btn .btn-primary target="_blank"}
+
+[More talks](../talks.qmd)
