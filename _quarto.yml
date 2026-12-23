@@ -32,6 +32,20 @@ website:
             href: field-notes/index.qmd
           - text: "Books"
             href: books.qmd
+      - text: "Topics"
+        menu:
+          - text: "Semiconductor Geopolitics"
+            href: topics/semiconductor-geopolitics.qmd
+          - text: "Critical Minerals"
+            href: topics/critical-minerals.qmd
+          - text: "Technology Geopolitics"
+            href: topics/technology-geopolitics.qmd
+          - text: "India Foreign Policy"
+            href: topics/india-foreign-policy.qmd
+          - text: "Public Policy"
+            href: topics/public-policy.qmd
+          - text: "Public Finance"
+            href: topics/public-finance.qmd
       - text: "Courses"
         href: courses.qmd
       - text: "Talks"
@@ -49,6 +63,9 @@ website:
       - icon: twitter-x
         href: https://x.com/pranaykotas
         aria-label: X (Twitter)
+      - icon: substack
+        href: https://substack.com/@pranaykotas
+        aria-label: Pranay Kotasthane on Substack
       - icon: linkedin
         href: https://www.linkedin.com/in/pranaykotas/
         aria-label: LinkedIn

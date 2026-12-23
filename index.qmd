@@ -1,6 +1,6 @@
 ---
 title: "Pranay Kotasthane"
-subtitle: "Policy Analyst | Author | Podcaster"
+subtitle: "Public policy researcher writing on technology geopolitics, Indian governance, and public finance"
 description: "Pranay Kotasthane is a public policy researcher at the Takshashila Institution, author of Fiscal Fables, and co-host of the Puliyabaazi podcast and the Watching the Wheels YouTube show. He writes on semiconductor geopolitics, critical minerals, technology policy, and Indian public finance."
 about:
   template: trestles
@@ -16,6 +16,9 @@ about:
     - icon: twitter-x
       text: X
       href: https://x.com/pranaykotas
+    - icon: substack
+      text: Substack
+      href: https://substack.com/@pranaykotas
     - icon: linkedin
       text: LinkedIn
       href: https://www.linkedin.com/in/pranaykotas/
@@ -54,6 +57,7 @@ listing:
         "https://orcid.org/0009-0005-5078-5322",
         "https://scholar.google.com/citations?user=LPqHQ4AAAAAJ",
         "https://x.com/pranaykotas",
+        "https://substack.com/@pranaykotas",
         "https://www.youtube.com/@puliyabaazi",
         "https://profile.google.com/@pranaykotas",
         "https://www.amazon.com/Pranay-Kotasthane/e/B0BSVH1PMC"
@@ -75,7 +79,8 @@ listing:
         { "@type": "NewsArticle", "url": "https://www.straitstimes.com/world/china-export-ban-on-engineers-and-equipment-disrupts-manufacturing-overseas" },
         { "@type": "NewsArticle", "url": "https://www.straitstimes.com/asia/south-asia/calls-mount-to-redraw-electoral-boundaries-across-india-to-ensure-fair-representation" },
         { "@type": "NewsArticle", "url": "https://www.straitstimes.com/asia/south-asia/boring-war-china-cuts-tbm-exports-india-digs-in" },
-        { "@type": "NewsArticle", "url": "https://www.scmp.com/week-asia/economics/article/3151284/india-courts-chip-makers-taiwan-and-quad-its-side-it-takes" }
+        { "@type": "NewsArticle", "url": "https://www.scmp.com/week-asia/economics/article/3151284/india-courts-chip-makers-taiwan-and-quad-its-side-it-takes" },
+        { "@type": "NewsArticle", "url": "https://www.cnbc.com/2023/06/26/japan-backed-fund-to-buy-semiconductor-firm-jsr-for-6point3-billion.html" }
       ]
     },
     {
@@ -152,7 +157,14 @@ I have co-authored four [books](books.qmd): *Missing in Action: Why You Should C
 
 I write [op-eds](op-eds/) for Indian newspapers and [blog posts](blog/), co-write the weekly [Anticipating the Unintended](newsletter.qmd) newsletter, co-host [Puliyabaazi](podcast.qmd), a Hindi-Urdu podcast on public policy, and co-host [Watching the Wheels](podcast.qmd#watching-the-wheels), a YouTube show on economics and policy with Amit Varma and Shruti Rajagopalan. I also [teach](courses.qmd) courses on public policy and geopolitics at Takshashila.
 
-My work on technology geopolitics and public policy has been cited in *The New York Times* ([1](https://www.nytimes.com/2026/11/02/world/asia/china-us-exports-ai-solar.html)), *The Wall Street Journal* ([1](https://www.wsj.com/articles/indias-manufacturing-push-takes-an-audacious-gamble-on-chips-11670946984), [2](https://www.wsj.com/opinion/indias-big-semiconductor-bet-e0e60891), [3](https://www.wsj.com/opinion/does-india-even-have-any-cards-ba4b7010)), *The Economist* ([1](https://www.economist.com/business/2024/06/20/indias-electronics-industry-is-surging), [2](https://www.economist.com/finance-and-economics/2024/05/16/narendra-modis-flagship-growth-scheme-is-off-to-a-sluggish-start), [3](https://www.economist.com/asia/2025/05/01/indias-new-chip-fab-rises-from-the-dust)), *The Straits Times* ([1](https://www.straitstimes.com/world/china-export-ban-on-engineers-and-equipment-disrupts-manufacturing-overseas), [2](https://www.straitstimes.com/asia/south-asia/calls-mount-to-redraw-electoral-boundaries-across-india-to-ensure-fair-representation), [3](https://www.straitstimes.com/asia/south-asia/boring-war-china-cuts-tbm-exports-india-digs-in)), and the *South China Morning Post* ([1](https://www.scmp.com/week-asia/economics/article/3151284/india-courts-chip-makers-taiwan-and-quad-its-side-it-takes)).
+My work on technology geopolitics and public policy has been cited in international media, and I have [appeared on CNBC to discuss semiconductor geopolitics](https://legion.takshashila.org.in/videos/chip-industry-sits-between-a-need-for-globalization-and-a-need-to-protect-national-security).
+
+- *The New York Times*: [China's technology export controls](https://www.nytimes.com/2026/11/02/world/asia/china-us-exports-ai-solar.html)
+- *The Wall Street Journal*: [India's manufacturing push for chips](https://www.wsj.com/articles/indias-manufacturing-push-takes-an-audacious-gamble-on-chips-11670946984), [India's semiconductor bet](https://www.wsj.com/opinion/indias-big-semiconductor-bet-e0e60891), and [India's strategic options](https://www.wsj.com/opinion/does-india-even-have-any-cards-ba4b7010)
+- *The Economist*: [India's electronics industry](https://www.economist.com/business/2024/06/20/indias-electronics-industry-is-surging), [India's flagship growth scheme](https://www.economist.com/finance-and-economics/2024/05/16/narendra-modis-flagship-growth-scheme-is-off-to-a-sluggish-start), and [India's new chip fab](https://www.economist.com/asia/2025/05/01/indias-new-chip-fab-rises-from-the-dust)
+- *The Straits Times*: [China's export ban on engineers and equipment](https://www.straitstimes.com/world/china-export-ban-on-engineers-and-equipment-disrupts-manufacturing-overseas), [India's electoral boundaries](https://www.straitstimes.com/asia/south-asia/calls-mount-to-redraw-electoral-boundaries-across-india-to-ensure-fair-representation), and [China's tunnel boring machine export controls](https://www.straitstimes.com/asia/south-asia/boring-war-china-cuts-tbm-exports-india-digs-in)
+- *South China Morning Post*: [India's efforts to attract chipmakers](https://www.scmp.com/week-asia/economics/article/3151284/india-courts-chip-makers-taiwan-and-quad-its-side-it-takes)
+- *CNBC*: [Japan's acquisition of semiconductor materials maker JSR](https://www.cnbc.com/2023/06/26/japan-backed-fund-to-buy-semiconductor-firm-jsr-for-6point3-billion.html)
 
 ```{=html}
 <section class="book-feature" aria-label="New book: Fiscal Fables">
