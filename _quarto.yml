@@ -55,7 +55,7 @@ website:
     right:
       - text: "Newsletter"
         href: newsletter.qmd
-      - text: "Podcast"
+      - text: "Podcasts"
         href: podcast.qmd
       - icon: rss
         href: blog/index.xml

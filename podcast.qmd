@@ -1,8 +1,11 @@
 ---
-title: "Podcast"
-description: "Puliyabaazi — a Hindi podcast on public policy"
-toc: false
+title: "Podcasts"
+description: "Puliyabaazi and Watching the Wheels — conversations on public policy, economics, and ideas"
+toc: true
+toc-depth: 2
 ---
+
+I co-host two shows: **Puliyabaazi** in Hindi-Urdu and **Watching the Wheels** in English.
 
 ## Puliyabaazi पुलियाबाज़ी
 
@@ -18,7 +21,7 @@ What began as a podcast has now spawned into a Hindi Substack and a magazine!
 
 ---
 
-## Listen on
+### Listen on
 
 ::: {.listen-links}
 [Spotify](https://open.spotify.com/show/5JVXED73qNjIT8n2nNMTFF){target="_blank"}
@@ -27,18 +30,14 @@ What began as a podcast has now spawned into a Hindi Substack and a magazine!
 [RSS](https://puliyabaazi.in/index.xml){target="_blank"}
 :::
 
-## We also make videos
+### Watch on YouTube
 [YouTube](https://www.youtube.com/@puliyabaazi){target="_blank"}
 
-See a sample episode
+Sample episode: [War elephants in ancient and medieval India](https://www.youtube.com/watch?v=M_oaRm6o_FY), with Aditya Ramanathan.
+
 {{< video https://www.youtube.com/watch?v=M_oaRm6o_FY>}}
 
-
-
-
----
-
-## What we cover
+### What we cover
 
 - Indian political economy
 - Foreign policy and strategic affairs
@@ -48,7 +47,7 @@ See a sample episode
 
 ---
 
-## Watching the Wheels — with Amit Varma and Shruti Rajagopalan {#watching-the-wheels}
+## Watching the Wheels {#watching-the-wheels}
 
 I also co-host **Watching the Wheels**, a YouTube show with **Amit Varma** and **Shruti Rajagopalan**, covering economics, public policy, and ideas.
 
@@ -57,3 +56,7 @@ I also co-host **Watching the Wheels**, a YouTube show with **Amit Varma** and *
   <a href="https://www.youtube.com/channel/UC9l0XrC2ZS6M4TlqbCGqjvQ" class="btn btn-primary" target="_blank">Watch on YouTube</a>
 </div>
 ```
+
+### Start with an episode
+
+[It Takes the World to Raise a Chip (episode 17)](https://www.youtube.com/watch?v=jAc91nXH4dg) explains how chips are made across countries and why their supply chains matter for geopolitics.

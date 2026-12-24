@@ -18,7 +18,7 @@ toc: false
     <a href="/talks.html" class="btn btn-outline-primary">Talks</a>
     <a href="/books.html" class="btn btn-outline-primary">Books</a>
     <a href="/courses.html" class="btn btn-outline-primary">Courses</a>
-    <a href="/podcast.html" class="btn btn-outline-primary">Podcast</a>
+    <a href="/podcast.html" class="btn btn-outline-primary">Podcasts</a>
     <a href="/newsletter.html" class="btn btn-outline-primary">Newsletter</a>
   </div>
 
