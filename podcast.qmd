@@ -49,13 +49,14 @@ Sample episode: [War elephants in ancient and medieval India](https://www.youtub
 
 ## Watching the Wheels {#watching-the-wheels}
 
-I also co-host **Watching the Wheels**, a YouTube show with **Amit Varma** and **Shruti Rajagopalan**, covering economics, public policy, and ideas.
+I also co-host **Watching the Wheels** with **Amit Varma** and **Shruti Rajagopalan**, covering economics, public policy, and ideas.
 
-```{=html}
-<div style="display:flex;gap:1rem;flex-wrap:wrap;margin:1.5rem 0;">
-  <a href="https://www.youtube.com/channel/UC9l0XrC2ZS6M4TlqbCGqjvQ" class="btn btn-primary" target="_blank">Watch on YouTube</a>
-</div>
-```
+### Listen or watch
+
+::: {.listen-links}
+[Spotify](https://open.spotify.com/show/033YT2hpzbEFGIBj9M1572){target="_blank"}
+[YouTube](https://www.youtube.com/channel/UC9l0XrC2ZS6M4TlqbCGqjvQ){target="_blank"}
+:::
 
 ### Start with an episode
 
