@@ -61,3 +61,5 @@ I also co-host **Watching the Wheels** with **Amit Varma** and **Shruti Rajagopa
 ### Start with an episode
 
 [It Takes the World to Raise a Chip (episode 17)](https://www.youtube.com/watch?v=jAc91nXH4dg) explains how chips are made across countries and why their supply chains matter for geopolitics.
+
+{{< video https://www.youtube.com/watch?v=jAc91nXH4dg >}}
